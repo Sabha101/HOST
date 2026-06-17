@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Sleek Interface Core Aesthetics */
+  .sleek-glass {
+    background: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+  }
+
+  .sleek-card-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .sleek-card-hover:hover {
+    transform: translateY(-3px);
+    border-color: rgba(99, 102, 241, 0.3);
+    background: rgba(15, 23, 42, 0.65);
+    box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.15),
+                0 1px 1px 0 rgba(255, 255, 255, 0.05) inset;
+  }
+
+  .sleek-gradient-text {
+    background: linear-gradient(135deg, #a78bfa 0%, #6366f1 50%, #3b82f6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .sleek-btn-primary {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    box-shadow: 0 4px 20px -2px rgba(99, 102, 241, 0.35);
+    transition: all 0.25s ease;
+  }
+  
+  .sleek-btn-primary:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 6px 24px -2px rgba(99, 102, 241, 0.45);
+    transform: translateY(-1px);
+  }
+
+  .sleek-btn-secondary {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+  }
+
+  .sleek-btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.15);
+  }
+
+  /* Premium scrollbar for the chat drawers and layout viewports */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #020617;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+

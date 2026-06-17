@@ -1,0 +1,6 @@
+{
+  "name": "HOSTBABYNA.COM",
+  "description": "Fast, Secure & Reliable Enterprise Web Hosting & Reseller Platform powered by NVMe SSD, LiteSpeed, and CloudLinux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
